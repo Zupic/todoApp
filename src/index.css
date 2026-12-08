@@ -1,0 +1,30 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #121212;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+ion-content {
+  --background: #121212;
+}
+
+ion-toolbar {
+  --background: #1a1a1a;
+  --color: #ffffff;
+}
+
+ion-card {
+  --background: #1e1e1e;
+  color: #ffffff;
+}
+
+ion-item {
+  --background: #1e1e1e;
+  --color: #ffffff;
+}

@@ -1,0 +1,65 @@
+
+.add-task-modal {
+  --height: 90%;
+  --border-radius: 20px;
+  --background: #121212;
+}
+
+.add-task-content {
+  --background: #121212;
+}
+
+.form-container {
+  padding: 24px 20px;
+}
+
+.form-container h2 {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.form-description {
+  color: #ffffff;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.form-label {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 22px 0 10px;
+}
+
+.form-item {
+  --background: #1e1e1e;
+  --color: #ffffff;
+  --border-radius: 10px;
+  --border-color: #383838;
+  --highlight-color-focused: #a78bfa;
+  --padding-start: 12px;
+  border-radius: 10px;
+}
+
+.form-item ion-input,
+.form-item ion-textarea,
+.form-item ion-select {
+  color: #ffffff;
+  --placeholder-color: #888888;
+}
+
+.form-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 35px;
+}
+
+.form-buttons ion-button {
+  --border-radius: 10px;
+  height: 48px;
+  font-weight: bold;
+}

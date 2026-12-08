@@ -1,0 +1,62 @@
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-card {
+  margin: 0;
+  background: #1e1e1e;
+  border: 1px solid #333333;
+  border-radius: 14px;
+}
+
+.task-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.task-card-header ion-checkbox {
+  --checkbox-background: #292929;
+  --checkbox-background-checked: #4000ff;
+  --border-color: #888888;
+  --border-color-checked: #4000ff;
+  margin-top: 5px;
+}
+
+.task-info {
+  flex: 1;
+}
+
+.task-info h3 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 10px;
+}
+
+.task-info .task-completed {
+  color: #888888;
+  text-decoration: line-through;
+}
+
+.task-status {
+  color: #aaaaaa;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.task-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  border-top: 1px solid #333333;
+  padding-top: 5px;
+}
+
+.task-actions ion-button {
+  font-size: 12px;
+}
